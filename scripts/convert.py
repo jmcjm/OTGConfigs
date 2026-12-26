@@ -244,7 +244,8 @@ VANILLA_MOBS = {
 # ------------------------------------------------------------------ biomes
 
 # In 1.12 a biome with ReplaceToBiomeName was saved under the id of that vanilla biome, so the game took mobs and colours
-# from it and never used SpawnMonsters and the colours in the file. Biomes named like a vanilla one kept its id.
+# from it and never used SpawnMonsters and the colours in the file. A biome named like a vanilla one (Hell, Sky, Ocean) is
+# that biome; there 1.12 ignored ReplaceToBiomeName, also an inherited one.
 # 1.12 name -> (registry name, grass and foliage colour drawn by the 1.12 client)
 SAVED_AS = {
     'Birch Forest': ('minecraft:birch_forest', 0x88BB66, 0x6BA940),
@@ -328,7 +329,7 @@ def write_biome(world, name, s, funcs):
     put('BiomeTemperature', s['BiomeTemperature'])
     put('BiomeWetness', s['BiomeWetness'])
     # SkyOre is a parent only and never placed.
-    target, grass, foliage = SAVED_AS['Sky' if name == 'SkyOre' else s.get('ReplaceToBiomeName') or name]
+    target, grass, foliage = SAVED_AS['Sky' if name == 'SkyOre' else name if name in SAVED_AS else s['ReplaceToBiomeName']]
     put('SkyColor', color(w['sky']))
     put('GrassColor', color(grass))
     put('FoliageColor', color(foliage))

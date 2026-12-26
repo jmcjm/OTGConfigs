@@ -38,8 +38,8 @@ CooledLavaBlock: minecraft:lava
 BiomeTemperature: 2.0
 BiomeWetness: 0.0
 SkyColor: 0x330808
-GrassColor: 0x59C93C
-FoliageColor: 0x30BB0B
+GrassColor: 0xBFB755
+FoliageColor: 0xAEA42A
 Music: minecraft:music.nether.nether_wastes
 MusicMinDelay: 1200
 MusicMaxDelay: 3600
@@ -78,8 +78,8 @@ NetherFossilEnabled: false
 EndCityEnabled: false
 RuinedPortalType: disabled
 OceanRuinsType: disabled
-SpawnMonsters: [{"mob": "minecraft:spider", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:zombie", "weight": 95, "min": 4, "max": 4}, {"mob": "minecraft:zombie_villager", "weight": 5, "min": 1, "max": 1}, {"mob": "minecraft:skeleton", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:creeper", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:slime", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:enderman", "weight": 10, "min": 1, "max": 4}, {"mob": "minecraft:witch", "weight": 5, "min": 1, "max": 1}, {"mob": "minecraft:ocelot", "weight": 2, "min": 1, "max": 1}]
-SpawnCreatures: [{"mob": "minecraft:sheep", "weight": 12, "min": 4, "max": 4}, {"mob": "minecraft:pig", "weight": 10, "min": 4, "max": 4}, {"mob": "minecraft:chicken", "weight": 10, "min": 4, "max": 4}, {"mob": "minecraft:cow", "weight": 8, "min": 4, "max": 4}, {"mob": "minecraft:parrot", "weight": 40, "min": 1, "max": 2}, {"mob": "minecraft:chicken", "weight": 10, "min": 4, "max": 4}]
-SpawnWaterCreatures: [{"mob": "minecraft:squid", "weight": 10, "min": 4, "max": 4}]
-SpawnAmbientCreatures: [{"mob": "minecraft:bat", "weight": 10, "min": 8, "max": 8}]
+SpawnMonsters: [{"mob": "minecraft:ghast", "weight": 50, "min": 4, "max": 4}, {"mob": "minecraft:zombified_piglin", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:magma_cube", "weight": 2, "min": 4, "max": 4}, {"mob": "minecraft:enderman", "weight": 1, "min": 4, "max": 4}]
+SpawnCreatures: []
+SpawnWaterCreatures: []
+SpawnAmbientCreatures: []
 InheritMobsBiomeName: 

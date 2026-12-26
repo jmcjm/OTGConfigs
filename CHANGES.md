@@ -32,7 +32,9 @@ villager files of both `WorldObjects` folders, `scripts/convert.py <original> <c
   and ScorchedForest ends up as the concrete powder of that height.
 - **Mobs and colours:** a biome with `ReplaceToBiomeName` was saved as that vanilla biome, and the game took mobs and colours
   from there. The 1.12 lists of those biomes are written out. The `SpawnMonsters` lists in the original files never had an
-  effect. Example: RedDesert has the mobs of a desert, not ghasts. Hell has the Nether mobs.
+  effect. Example: RedDesert has the mobs of a desert, not ghasts. Hell, Sky and Ocean have the name of a vanilla biome and
+  were that biome. So Hell is the only biome with the Nether mobs of 1.12.2: ghasts, zombie pigmen (now zombified piglins),
+  magma cubes and a few endermen. Piglins did not exist.
 
 ## Left out
 
