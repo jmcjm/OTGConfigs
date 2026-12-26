@@ -436,7 +436,6 @@ def write_world(world, s, funcs):
     put('CustomStructureType', 'BO3')
     put('UseOldBO3StructureRarity', 'true')
     put('MaximumCustomStructureRadius', s['MaximumCustomStructureRadius'])
-    put('DecorationBoundsCheck', s['PopulationBoundsCheck'])
 
     put('UseModernCaves', 'false')
     put('CavesEnabled', 'true')
