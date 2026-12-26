@@ -29,7 +29,7 @@ GroundBlock: minecraft:netherrack
 UnderWaterSurfaceBlock: minecraft:netherrack
 SurfaceAndGroundControl: 
 ReplacedBlocks: (minecraft:air,minecraft:lava,1,6),(minecraft:lava,minecraft:black_concrete_powder,60,64),(minecraft:lava,minecraft:gray_concrete_powder,65,66),(minecraft:lava,minecraft:light_gray_concrete_powder,67,68),(minecraft:lava,minecraft:gray_concrete_powder,69,70),(minecraft:lava,minecraft:white_concrete_powder,71,72),(minecraft:lava,minecraft:light_gray_concrete_powder,73,74),(minecraft:lava,minecraft:gray_concrete_powder,75,77),(minecraft:lava,minecraft:black_concrete_powder,78,80),(minecraft:lava,minecraft:gray_concrete_powder,81,83),(minecraft:lava,minecraft:black_concrete_powder,84,86),(minecraft:lava,minecraft:white_concrete_powder,87,88),(minecraft:lava,minecraft:netherrack,89,96),(minecraft:fire,minecraft:air,60,96),(minecraft:netherrack,minecraft:black_concrete_powder,60,64),(minecraft:netherrack,minecraft:gray_concrete_powder,65,66),(minecraft:netherrack,minecraft:light_gray_concrete_powder,67,68),(minecraft:netherrack,minecraft:gray_concrete_powder,69,70),(minecraft:netherrack,minecraft:white_concrete_powder,71,72),(minecraft:netherrack,minecraft:light_gray_concrete_powder,73,74),(minecraft:netherrack,minecraft:gray_concrete_powder,75,77),(minecraft:netherrack,minecraft:black_concrete_powder,78,80),(minecraft:netherrack,minecraft:gray_concrete_powder,81,83),(minecraft:netherrack,minecraft:black_concrete_powder,84,86),(minecraft:netherrack,minecraft:white_concrete_powder,87,88)
-UseWorldWaterLevel: false
+UseWorldWaterLevel: true
 WaterLevelMax: 63
 WaterLevelMin: 0
 WaterBlock: minecraft:lava

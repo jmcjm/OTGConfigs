@@ -29,7 +29,7 @@ GroundBlock: minecraft:stone
 UnderWaterSurfaceBlock: minecraft:stone
 SurfaceAndGroundControl: 
 ReplacedBlocks: (minecraft:stone,minecraft:cyan_terracotta,36,42),(minecraft:stone,minecraft:cyan_terracotta,45,51),(minecraft:stone,minecraft:gray_terracotta,52,53),(minecraft:stone,minecraft:black_terracotta,54,55),(minecraft:stone,minecraft:brown_terracotta,56,57),(minecraft:stone,minecraft:cyan_terracotta,60,63),(minecraft:stone,minecraft:cyan_terracotta,65,70),(minecraft:stone,minecraft:gray_terracotta,73,75),(minecraft:stone,minecraft:brown_terracotta,76,77),(minecraft:stone,minecraft:cyan_terracotta,78,80),(minecraft:stone,minecraft:black_terracotta,81,82),(minecraft:stone,minecraft:gray_terracotta,83,84),(minecraft:stone,minecraft:light_blue_terracotta,85,86),(minecraft:stone,minecraft:cyan_terracotta,89,96),(minecraft:stone,minecraft:cyan_terracotta,99,108),(minecraft:stone,minecraft:light_blue_terracotta,109,111),(minecraft:stone,minecraft:brown_terracotta,114,116),(minecraft:stone,minecraft:gray_terracotta,117,119),(minecraft:stone,minecraft:light_blue_terracotta,123,125),(minecraft:stone,minecraft:snow_block,126,126),(minecraft:stone,minecraft:packed_ice,127,127),(minecraft:stone,minecraft:snow_block,128,130),(minecraft:stone,minecraft:ice,131,131),(minecraft:stone,minecraft:packed_ice,132,133),(minecraft:stone,minecraft:snow_block,134,145)
-UseWorldWaterLevel: false
+UseWorldWaterLevel: true
 WaterLevelMax: 63
 WaterLevelMin: 0
 WaterBlock: minecraft:air

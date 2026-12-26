@@ -29,7 +29,7 @@ GroundBlock: minecraft:netherrack
 UnderWaterSurfaceBlock: minecraft:netherrack
 SurfaceAndGroundControl: 
 ReplacedBlocks: (minecraft:air,minecraft:lava,1,6)
-UseWorldWaterLevel: false
+UseWorldWaterLevel: true
 WaterLevelMax: 63
 WaterLevelMin: 0
 WaterBlock: minecraft:lava

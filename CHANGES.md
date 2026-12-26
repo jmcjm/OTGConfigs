@@ -1,8 +1,11 @@
-# Port to OpenTerrainGenerator 0.6 / Minecraft 26.4.1
+# Port to OpenTerrainGenerator 0.8 / Minecraft 26.4.1
 
 `world_nether` and `world_the_end` were written for OTG 1.12.2 v6 on Spigot. They are now the DimensionPresets
 `OTGConfigs Nether` and `OTGConfigs The End`, and the WorldPreset `OTGConfigs World` puts them behind the Nether and End
 portals of a vanilla overworld. The originals are in the history (branch `master`).
+
+**Needs OTG 0.8.** The End has air for water, as in the original, and OTG 0.6 stops generating at the first structure of such a world.
+With 0.7 it runs, but the border of the quartz hills is wider than in 1.12.
 
 **Install:** copy `DimensionPresets/` and `WorldPresets/` into `config/OpenTerrainGenerator/` and create a world of the type
 "OTGConfigs World" (server: `level-type=otg\:otgconfigs_world`). The loot tables `otgconfigs:chests/...` of the README are
@@ -21,8 +24,8 @@ villager files of both `WorldObjects` folders, `scripts/convert.py <original> <c
   of every larger SkyDesert, which its `BiomeRarityWhenIsle: 1` does not suggest.
 - **Inheritance:** `BiomeExtends` is written out: the resources of the parent follow the child's own, without those the child
   has itself. The three parent biomes are kept and never placed.
-- **Liquids:** `UseWorldWaterLevel: true` took the liquid of the world as well as its level (lava in the Nether, air in the
-  End). 26.4 takes the level only, so every biome now names both.
+- **Liquids:** `UseWorldWaterLevel: true` takes the liquid of the world as well as its level, as in 1.12: lava in the Nether, air
+  in the End. The biome files show the same values.
 - **Caves:** OTG's own carvers, as in 1.12, no noise caves and no ore veins.
 - **Blocks, items, tile entities, villager trades:** Minecraft's own flattening table and data fixers, after reading each name
   the way v6 did: `LAVA` and `SNOW` are still lava and the snow block, stairs without data face north. Seven old Nether objects
@@ -49,11 +52,6 @@ villager files of both `WorldObjects` folders, `scripts/convert.py <original> <c
 
 ## Different from the original
 
-- **Villages in SkyPlains are off.** OTG 0.6 stops generating when the world config has `WaterBlock: minecraft:air` and a
-  structure asks for the surface. The End config therefore says water, which is never placed, and all biomes say air. Structures
-  then take Y 63 for the surface where the ground is lower, and the villages of SkyPlains (ground at Y 50) would float. Once
-  OTG accepts air there: `WaterBlock: minecraft:air` in `DimensionPresetConfig.ini` and `VillageType: sandstone` in
-  `SkyPlains.bc`. SkyDesert keeps its villages; in its hollows below Y 62 one can stand too high.
 - **Dragon fight:** 1.12 had the dragon and the exit portal, but not the ten obsidian pillars with crystals. OTG has only both
   together (`CreateDragonFight`), so the pillars are new.
 - **Fortresses** spawn blazes and wither skeletons in the open, as in vanilla. OTG v6 forgot that list and had only the spawners.

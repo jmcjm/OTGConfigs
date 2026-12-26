@@ -29,7 +29,7 @@ GroundBlock: minecraft:white_terracotta
 UnderWaterSurfaceBlock: minecraft:white_terracotta
 SurfaceAndGroundControl: MesaBryce
 ReplacedBlocks: (minecraft:air,minecraft:lava,1,6)
-UseWorldWaterLevel: false
+UseWorldWaterLevel: true
 WaterLevelMax: 63
 WaterLevelMin: 0
 WaterBlock: minecraft:lava

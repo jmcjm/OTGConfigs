@@ -29,7 +29,7 @@ GroundBlock: minecraft:end_stone
 UnderWaterSurfaceBlock: minecraft:end_stone
 SurfaceAndGroundControl: 
 ReplacedBlocks: (minecraft:end_stone,minecraft:clay,40,41),(minecraft:end_stone,minecraft:light_blue_concrete_powder,42,44),(minecraft:end_stone,minecraft:snow_block,45,46),(minecraft:end_stone,minecraft:clay,47,48),(minecraft:end_stone,minecraft:blue_concrete_powder,51,53),(minecraft:end_stone,minecraft:cyan_concrete_powder,54,56),(minecraft:end_stone,minecraft:snow_block,57,58),(minecraft:end_stone,minecraft:green_concrete_powder,59,61),(minecraft:end_stone,minecraft:lime_concrete_powder,62,64),(minecraft:end_stone,minecraft:clay,65,66),(minecraft:end_stone,minecraft:light_blue_concrete_powder,67,69),(minecraft:end_stone,minecraft:snow_block,70,71),(minecraft:end_stone,minecraft:clay,72,73),(minecraft:end_stone,minecraft:blue_concrete_powder,76,78),(minecraft:end_stone,minecraft:cyan_concrete_powder,79,81),(minecraft:end_stone,minecraft:snow_block,82,83),(minecraft:end_stone,minecraft:green_concrete_powder,84,86),(minecraft:end_stone,minecraft:lime_concrete_powder,87,89),(minecraft:end_stone,minecraft:clay,90,91)
-UseWorldWaterLevel: false
+UseWorldWaterLevel: true
 WaterLevelMax: 63
 WaterLevelMin: 0
 WaterBlock: minecraft:air

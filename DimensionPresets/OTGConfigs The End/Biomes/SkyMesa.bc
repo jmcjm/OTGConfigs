@@ -29,7 +29,7 @@ GroundBlock: minecraft:end_stone
 UnderWaterSurfaceBlock: minecraft:end_stone
 SurfaceAndGroundControl: 
 ReplacedBlocks: (minecraft:end_stone,minecraft:snow_block,42,43),(minecraft:end_stone,minecraft:pink_concrete_powder,44,45),(minecraft:end_stone,minecraft:purple_concrete_powder,46,47),(minecraft:end_stone,minecraft:snow_block,48,49),(minecraft:end_stone,minecraft:white_concrete_powder,50,51),(minecraft:end_stone,minecraft:pink_concrete_powder,52,53),(minecraft:end_stone,minecraft:magenta_concrete_powder,54,55),(minecraft:end_stone,minecraft:purple_concrete_powder,56,57),(minecraft:end_stone,minecraft:red_concrete_powder,58,59),(minecraft:end_stone,minecraft:snow_block,60,61),(minecraft:end_stone,minecraft:pink_concrete_powder,62,63),(minecraft:end_stone,minecraft:purple_concrete_powder,64,65),(minecraft:end_stone,minecraft:snow_block,66,67),(minecraft:end_stone,minecraft:white_concrete_powder,68,69),(minecraft:end_stone,minecraft:pink_concrete_powder,70,71),(minecraft:end_stone,minecraft:magenta_concrete_powder,72,73),(minecraft:end_stone,minecraft:purple_concrete_powder,74,75),(minecraft:end_stone,minecraft:red_concrete_powder,76,77),(minecraft:end_stone,minecraft:snow_block,78,79),(minecraft:end_stone,minecraft:pink_concrete_powder,80,81),(minecraft:end_stone,minecraft:purple_concrete_powder,82,83),(minecraft:end_stone,minecraft:snow_block,84,85),(minecraft:end_stone,minecraft:white_concrete_powder,86,87),(minecraft:end_stone,minecraft:pink_concrete_powder,88,89)
-UseWorldWaterLevel: false
+UseWorldWaterLevel: true
 WaterLevelMax: 63
 WaterLevelMin: 0
 WaterBlock: minecraft:air

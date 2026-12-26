@@ -29,7 +29,7 @@ GroundBlock: minecraft:end_stone
 UnderWaterSurfaceBlock: minecraft:end_stone
 SurfaceAndGroundControl: 
 ReplacedBlocks: None
-UseWorldWaterLevel: false
+UseWorldWaterLevel: true
 WaterLevelMax: 63
 WaterLevelMin: 0
 WaterBlock: minecraft:air
@@ -57,7 +57,7 @@ StrongholdsEnabled: true
 WoodlandMansionsEnabled: false
 OceanMonumentsEnabled: false
 NetherFortressesEnabled: true
-VillageType: disabled
+VillageType: sandstone
 MineshaftType: normal
 RareBuildingType: disabled
 MineshaftProbability: 0.01

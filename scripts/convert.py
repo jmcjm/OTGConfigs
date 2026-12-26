@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Converts OTGConfigs' world_nether and world_the_end (OTG 1.12.2 on Bukkit) to OpenTerrainGenerator 0.6 / Minecraft 26.4.1.
+"""Converts OTGConfigs' world_nether and world_the_end (OTG 1.12.2 on Bukkit) to OpenTerrainGenerator 0.8 / Minecraft 26.4.1.
 
 Usage: convert.py <source> <converted nbt> <output>
   source         a checkout of the original (branch master): world_nether/ and world_the_end/
@@ -265,10 +265,6 @@ SAVED_AS = {
 }
 
 
-# Consequence of the water in the End's world config (see WaterBlock in write_world): structures take Y 63 for the surface
-# wherever the ground is lower. In SkyPlains it is at about Y 50, so its sandstone villages would hang in the air. To be
-# removed together with that water once OTG accepts air there.
-OFF_ON_06 = {('SkyPlains', 'VillageType')}
 
 
 def write_biome(world, name, s, funcs):
@@ -315,8 +311,8 @@ def write_biome(world, name, s, funcs):
     put('SurfaceAndGroundControl', s['SurfaceAndGroundControl'])
     put('ReplacedBlocks', replaced_blocks(name, s['ReplacedBlocks']))
     if s['UseWorldWaterLevel'] == 'true':
-        # In 1.12 this took the world's liquid too: lava in the Nether, air in the End. 26.4 takes the level only.
-        s = dict(s, UseWorldWaterLevel='false', **{k: WORLD_CONFIG[world][k] for k in
+        # The levels and liquids of the world apply: lava in the Nether, air in the End. The file shows the same values.
+        s = dict(s, **{k: WORLD_CONFIG[world][k] for k in
                                                    ('WaterLevelMax', 'WaterLevelMin', 'WaterBlock', 'IceBlock', 'CooledLavaBlock')})
     for k in ('UseWorldWaterLevel', 'WaterLevelMax', 'WaterLevelMin'):
         put(k, s[k])
@@ -343,7 +339,7 @@ def write_biome(world, name, s, funcs):
     for new, old in (('StrongholdsEnabled',) * 2, ('WoodlandMansionsEnabled', 'WoodLandMansionsEnabled'),
                      ('OceanMonumentsEnabled',) * 2, ('NetherFortressesEnabled',) * 2, ('VillageType',) * 2,
                      ('MineshaftType',) * 2, ('RareBuildingType',) * 2):
-        put(new, 'disabled' if (name, new) in OFF_ON_06 else s[old])
+        put(new, s[old])
     put('MineshaftProbability', dec(float(s['MineshaftRarity']) / 100))
     for k in ('BuriedTreasureEnabled', 'ShipWreckEnabled', 'ShipWreckBeachedEnabled', 'PillagerOutpostEnabled',
               'BastionRemnantEnabled', 'NetherFossilEnabled', 'EndCityEnabled'):
@@ -375,7 +371,7 @@ def write_world(world, s, funcs):
     put('Author', AUTHOR)
     put('Description', w['description'])
     put('MajorVersion', 0)
-    put('MinorVersion', 1)
+    put('MinorVersion', 2)
     put('RegistryName', w['registry'])
     put('SelectableInWorldCreation', 'false')
     put('WorldFog', color(w['fog']))
@@ -413,10 +409,7 @@ def write_world(world, s, funcs):
     put('BedrockBlock', M.block(s['BedrockobBlock']))
     for k in ('RemoveSurfaceStone', 'DisableBedrock', 'CeilingBedrock', 'FlatBedrock', 'WaterLevelMax', 'WaterLevelMin'):
         put(k, s[k])
-    # OTG 0.6 hangs at the first vanilla structure when the world config has air for water ("Cannot set air"). The biomes
-    # carry the air instead; the water here is never placed and only seen by structures looking for the surface.
-    put('WaterBlock', 'minecraft:water' if s['WaterBlock'] == 'AIR' else M.block(s['WaterBlock']))
-    for k in ('IceBlock', 'CooledLavaBlock'):
+    for k in ('WaterBlock', 'IceBlock', 'CooledLavaBlock'):
         put(k, M.block(s[k]))
     put('BetterSnowFall', s['BetterSnowFall'])
     put('DisableOreGen', 'false')

@@ -29,7 +29,7 @@ GroundBlock: minecraft:ice
 UnderWaterSurfaceBlock: minecraft:ice
 SurfaceAndGroundControl: 
 ReplacedBlocks: None
-UseWorldWaterLevel: false
+UseWorldWaterLevel: true
 WaterLevelMax: 63
 WaterLevelMin: 0
 WaterBlock: minecraft:air

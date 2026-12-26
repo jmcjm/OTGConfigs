@@ -29,7 +29,7 @@ GroundBlock: minecraft:red_sand
 UnderWaterSurfaceBlock: minecraft:red_sand
 SurfaceAndGroundControl: 
 ReplacedBlocks: (minecraft:air,minecraft:lava,1,6),(minecraft:sandstone,minecraft:red_sand,0,127)
-UseWorldWaterLevel: false
+UseWorldWaterLevel: true
 WaterLevelMax: 63
 WaterLevelMin: 0
 WaterBlock: minecraft:lava
