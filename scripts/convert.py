@@ -465,7 +465,8 @@ def write_world(world, s, funcs):
                    RespawnAnchorWorks='true', HasRaids='false', InfiniBurn='minecraft:infiniburn_nether',
                    EffectsLocation='minecraft:the_nether', AmbientLight=0.1, MonsterSpawnLightLevel=15)
     else:
-        dim = dict(LogicalHeight=256, FixedTime=6000, HasSkylight='true', HasCeiling='false', UltraWarm='false',
+        # No sky light, as in 1.12: with it only endermen spawn on open ground, other monsters avoid light.
+        dim = dict(LogicalHeight=256, FixedTime=6000, HasSkylight='false', HasCeiling='false', UltraWarm='false',
                    Natural='false', CoordinateScale=1.0, CreateDragonFight='true', PiglinSafe='false', BedWorks='false',
                    RespawnAnchorWorks='false', HasRaids='true', InfiniBurn='minecraft:infiniburn_end',
                    EffectsLocation='minecraft:the_end', AmbientLight=0.25, MonsterSpawnLightLevel=0)

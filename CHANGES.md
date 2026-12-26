@@ -35,6 +35,9 @@ villager files of both `WorldObjects` folders, `scripts/convert.py <original> <c
   effect. Example: RedDesert has the mobs of a desert, not ghasts. Hell, Sky and Ocean have the name of a vanilla biome and
   were that biome. So Hell is the only biome with the Nether mobs of 1.12.2: ghasts, zombie pigmen (now zombified piglins),
   magma cubes and a few endermen. Piglins did not exist.
+- **Light in the End:** no sky light (`HasSkylight: false`), as in 1.12; today's vanilla End has it. Under sky light only
+  endermen would spawn on open ground; without it all monsters of the biome can. The brightness has not been seen in a game
+  client; `AmbientLight` (0.25) in `DimensionPresetConfig.ini` changes it.
 
 ## Left out
 
