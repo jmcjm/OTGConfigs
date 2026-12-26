@@ -1,0 +1,14 @@
+Version: 1
+MajorVersion: 0
+MinorVersion: 1
+DisplayName: "OTGConfigs World"
+Description: "Vanilla overworld with the Nether and the End of totemo's OTGConfigs."
+Overworld:
+  NonOTGWorldType: "normal"
+Nether:
+  PresetFolderName: "OTGConfigs Nether"
+End:
+  PresetFolderName: "OTGConfigs The End"
+Settings:
+  GenerateStructures: true
+  BonusChest: false
