@@ -68,7 +68,7 @@ EndCityEnabled: false
 RuinedPortalType: disabled
 OceanRuinsType: disabled
 SpawnMonsters: [{"mob": "minecraft:spider", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:skeleton", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:creeper", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:slime", "weight": 100, "min": 4, "max": 4}, {"mob": "minecraft:enderman", "weight": 10, "min": 1, "max": 4}, {"mob": "minecraft:witch", "weight": 5, "min": 1, "max": 1}, {"mob": "minecraft:zombie", "weight": 19, "min": 4, "max": 4}, {"mob": "minecraft:zombie_villager", "weight": 1, "min": 1, "max": 1}, {"mob": "minecraft:husk", "weight": 80, "min": 4, "max": 4}]
-SpawnCreatures: [{"mob": "minecraft:rabbit", "weight": 4, "min": 2, "max": 3}]
+SpawnCreatures: []
 SpawnWaterCreatures: [{"mob": "minecraft:squid", "weight": 10, "min": 4, "max": 4}]
 SpawnAmbientCreatures: [{"mob": "minecraft:bat", "weight": 10, "min": 8, "max": 8}]
 InheritMobsBiomeName: 

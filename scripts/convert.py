@@ -209,35 +209,32 @@ def mob(name, weight, lo, hi):
 
 MONSTERS = [mob('spider', 100, 4, 4), mob('zombie', 95, 4, 4), mob('zombie_villager', 5, 1, 1), mob('skeleton', 100, 4, 4),
             mob('creeper', 100, 4, 4), mob('slime', 100, 4, 4), mob('enderman', 10, 1, 4), mob('witch', 5, 1, 1)]
-FARM = [mob('sheep', 12, 4, 4), mob('pig', 10, 4, 4), mob('chicken', 10, 4, 4), mob('cow', 8, 4, 4)]
 
 
 def without(mobs, *names):
     return [m for m in mobs if m['mob'][10:] not in names]
 
 
-ICY = (without(MONSTERS, 'skeleton') + [mob('skeleton', 20, 4, 4), mob('stray', 80, 4, 4)],
-       [mob('rabbit', 10, 2, 3), mob('polar_bear', 1, 1, 2)])
+ICY = without(MONSTERS, 'skeleton') + [mob('skeleton', 20, 4, 4), mob('stray', 80, 4, 4)]
 DRY = (without(MONSTERS, 'zombie', 'zombie_villager')
-       + [mob('zombie', 19, 4, 4), mob('zombie_villager', 1, 1, 1), mob('husk', 80, 4, 4)], [mob('rabbit', 4, 2, 3)])
-# Spawn lists of vanilla 1.12.2: (monsters, creatures). Every other vanilla biome also has squid and bats.
-VANILLA_MOBS = {
-    'minecraft:birch_forest': (MONSTERS, FARM),
-    'minecraft:river': (MONSTERS, []),
-    'minecraft:ocean': (MONSTERS, []),
-    'minecraft:beaches': (MONSTERS, []),
-    'minecraft:mesa': (MONSTERS, []),
-    'minecraft:jungle': (MONSTERS + [mob('ocelot', 2, 1, 1)],
-                         FARM + [mob('parrot', 40, 1, 2), mob('chicken', 10, 4, 4)]),
+       + [mob('zombie', 19, 4, 4), mob('zombie_villager', 1, 1, 1), mob('husk', 80, 4, 4)])
+# Monsters of vanilla 1.12.2. Every other vanilla biome also has squid and bats.
+VANILLA_MONSTERS = {
+    'minecraft:birch_forest': MONSTERS,
+    'minecraft:river': MONSTERS,
+    'minecraft:ocean': MONSTERS,
+    'minecraft:beaches': MONSTERS,
+    'minecraft:mesa': MONSTERS,
+    'minecraft:jungle': MONSTERS + [mob('ocelot', 2, 1, 1)],
     'minecraft:mutated_ice_flats': ICY, 'minecraft:ice_flats': ICY, 'minecraft:ice_mountains': ICY,
     'minecraft:desert': DRY, 'minecraft:desert_hills': DRY,
-    'minecraft:extreme_hills': (MONSTERS, FARM + [mob('llama', 5, 4, 6)]),
-    'minecraft:smaller_extreme_hills': (MONSTERS, FARM + [mob('llama', 5, 4, 6)]),
-    'minecraft:taiga_cold_hills': (MONSTERS, FARM + [mob('wolf', 8, 4, 4), mob('rabbit', 4, 2, 3)]),
-    'minecraft:plains': (MONSTERS, FARM + [mob('horse', 5, 2, 6), mob('donkey', 1, 1, 3)]),
-    'minecraft:hell': ([mob('ghast', 50, 4, 4), mob('zombified_piglin', 100, 4, 4), mob('magma_cube', 2, 4, 4),
-                        mob('enderman', 1, 4, 4)], []),
-    'minecraft:sky': ([mob('enderman', 10, 4, 4)], []),
+    'minecraft:extreme_hills': MONSTERS,
+    'minecraft:smaller_extreme_hills': MONSTERS,
+    'minecraft:taiga_cold_hills': MONSTERS,
+    'minecraft:plains': MONSTERS,
+    'minecraft:hell': [mob('ghast', 50, 4, 4), mob('zombified_piglin', 100, 4, 4), mob('magma_cube', 2, 4, 4),
+                       mob('enderman', 1, 4, 4)],
+    'minecraft:sky': [mob('enderman', 10, 4, 4)],
 }
 
 
@@ -354,10 +351,10 @@ def write_biome(world, name, s, funcs):
     put('RuinedPortalType', 'disabled')
     put('OceanRuinsType', 'disabled')
 
-    monsters, creatures = VANILLA_MOBS[target]
     common = target not in ('minecraft:hell', 'minecraft:sky')
-    put('SpawnMonsters', json.dumps(monsters))
-    put('SpawnCreatures', json.dumps(creatures))
+    put('SpawnMonsters', json.dumps(VANILLA_MONSTERS[target]))
+    # New chunks got the animals of the file, none. Later ones needed grass and light above 8; both worlds had no sky light.
+    put('SpawnCreatures', '[]')
     put('SpawnWaterCreatures', json.dumps([mob('squid', 10, 4, 4)] if common else []))
     put('SpawnAmbientCreatures', json.dumps([mob('bat', 10, 8, 8)] if common else []))
     put('InheritMobsBiomeName', '')

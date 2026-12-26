@@ -60,5 +60,7 @@ villager files of both `WorldObjects` folders, `scripts/convert.py <original> <c
 - **Mineshafts** are rarer: 0.4 % of the chunks instead of 1 %, OTG 26.4 cannot change that.
 - **Caves** end at Y 9 (Y 2 in v6), so the lava at Y 1 to 6 is rarely seen.
 - **Volatility** and its weights are blended between neighbouring biomes; 1.12 switched at the border.
+- **No animals:** `SpawnCreatures` is empty. New chunks had none in 1.12, and later ones needed grass and light above 8. Only the
+  grass of SkyOasis allowed them, next to a light, and that is gone. Today's rules would also allow rabbits on sand and snow.
 - **Village and temple styles** are those of 26.4.
 - `Author` and `Description` were unset ("Unknown"); they now carry the credits of the README.
