@@ -1,0 +1,33 @@
+Author: totemo
+Description: Coral shape D, pink concrete standing in for dead brain coral blocks.
+Version: 3
+SettingsMode: WriteDisable
+Tree: true
+Frequency: 0
+Rarity: 100.0
+RotateRandomly: true
+SpawnHeight: highestBlock
+SpawnHeightOffset: 0
+SpawnHeightVariance: 0
+MinHeight: 0
+MaxHeight: 255
+ExtrudeMode: None
+ExtrudeThroughBlocks: minecraft:air
+MaxBranchDepth: 10
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+
+Block(-1,1,0,minecraft:pink_concrete)
+Block(-1,2,1,minecraft:pink_concrete)
+Block(-1,2,2,minecraft:pink_concrete)
+Block(-1,3,3,minecraft:pink_concrete)
+Block(-1,3,4,minecraft:pink_concrete)
+Block(-1,4,5,minecraft:pink_concrete)
+Block(0,0,0,minecraft:pink_concrete)
+Block(1,0,0,minecraft:pink_concrete)
+Block(1,1,1,minecraft:pink_concrete)
+Block(1,1,2,minecraft:pink_concrete)
+Block(1,2,3,minecraft:pink_concrete)
+Block(1,2,4,minecraft:pink_concrete)
+BlockCheck(0,-1,0,minecraft:sand,minecraft:red_sand,minecraft:gravel,minecraft:clay)

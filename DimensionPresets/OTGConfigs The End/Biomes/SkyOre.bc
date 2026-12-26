@@ -1,0 +1,68 @@
+ConfigVersion: 3
+BiomeType: END
+BiomeTags: COLD, DRY, END
+BiomeSize: 2
+BiomeRarity: 17
+BiomeMapColor: 0x8080FF
+RiverBiome: 
+IsleInBiomes: 
+BiomeSizeWhenIsle: 2
+BiomeRarityWhenIsle: 17
+BorderInBiomes: 
+NotBorderNear: 
+BiomeSizeWhenBorder: 2
+BiomeHeight: -0.4
+BiomeVolatility: 0.17
+SmoothRadius: 6
+CustomHeightControlSmoothRadius: 0
+PeakFactor: 1.0
+ValleyFactor: 1.0
+Volatility1: 3.5
+Volatility2: 0.333333333333
+VolatilityWeight1: 0.0
+VolatilityWeight2: 1.2
+DisableBiomeHeight: false
+CustomHeightControl: 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0
+StoneBlock: minecraft:end_stone
+SurfaceBlock: minecraft:end_stone
+GroundBlock: minecraft:end_stone
+UnderWaterSurfaceBlock: minecraft:end_stone
+SurfaceAndGroundControl: 
+ReplacedBlocks: None
+UseWorldWaterLevel: false
+WaterLevelMax: 63
+WaterLevelMin: 0
+WaterBlock: minecraft:air
+IceBlock: minecraft:ice
+CooledLavaBlock: minecraft:lava
+BiomeTemperature: 0.5
+BiomeWetness: 0.5
+SkyColor: 0x000000
+GrassColor: 0x8EB971
+FoliageColor: 0x71A74D
+Ore(minecraft:gold_ore,8,18,100.0,5,50,minecraft:end_stone,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:white_terracotta,minecraft:orange_terracotta,minecraft:magenta_terracotta,minecraft:light_blue_terracotta,minecraft:yellow_terracotta,minecraft:lime_terracotta,minecraft:pink_terracotta,minecraft:gray_terracotta,minecraft:light_gray_terracotta,minecraft:cyan_terracotta,minecraft:purple_terracotta,minecraft:blue_terracotta,minecraft:brown_terracotta,minecraft:green_terracotta,minecraft:red_terracotta,minecraft:black_terracotta)
+Ore(minecraft:diamond_ore,8,2,100.0,5,32,minecraft:end_stone,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:white_terracotta,minecraft:orange_terracotta,minecraft:magenta_terracotta,minecraft:light_blue_terracotta,minecraft:yellow_terracotta,minecraft:lime_terracotta,minecraft:pink_terracotta,minecraft:gray_terracotta,minecraft:light_gray_terracotta,minecraft:cyan_terracotta,minecraft:purple_terracotta,minecraft:blue_terracotta,minecraft:brown_terracotta,minecraft:green_terracotta,minecraft:red_terracotta,minecraft:black_terracotta)
+Ore(minecraft:lapis_ore,8,2,100.0,5,32,minecraft:end_stone,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:white_terracotta,minecraft:orange_terracotta,minecraft:magenta_terracotta,minecraft:light_blue_terracotta,minecraft:yellow_terracotta,minecraft:lime_terracotta,minecraft:pink_terracotta,minecraft:gray_terracotta,minecraft:light_gray_terracotta,minecraft:cyan_terracotta,minecraft:purple_terracotta,minecraft:blue_terracotta,minecraft:brown_terracotta,minecraft:green_terracotta,minecraft:red_terracotta,minecraft:black_terracotta)
+Ore(minecraft:emerald_ore,5,2,100.0,5,32,minecraft:end_stone,minecraft:stone,minecraft:granite,minecraft:polished_granite,minecraft:diorite,minecraft:polished_diorite,minecraft:andesite,minecraft:polished_andesite,minecraft:white_terracotta,minecraft:orange_terracotta,minecraft:magenta_terracotta,minecraft:light_blue_terracotta,minecraft:yellow_terracotta,minecraft:lime_terracotta,minecraft:pink_terracotta,minecraft:gray_terracotta,minecraft:light_gray_terracotta,minecraft:cyan_terracotta,minecraft:purple_terracotta,minecraft:blue_terracotta,minecraft:brown_terracotta,minecraft:green_terracotta,minecraft:red_terracotta,minecraft:black_terracotta)
+StrongholdsEnabled: true
+WoodlandMansionsEnabled: false
+OceanMonumentsEnabled: false
+NetherFortressesEnabled: true
+VillageType: disabled
+MineshaftType: normal
+RareBuildingType: disabled
+MineshaftProbability: 0.01
+BuriedTreasureEnabled: false
+ShipWreckEnabled: false
+ShipWreckBeachedEnabled: false
+PillagerOutpostEnabled: false
+BastionRemnantEnabled: false
+NetherFossilEnabled: false
+EndCityEnabled: false
+RuinedPortalType: disabled
+OceanRuinsType: disabled
+SpawnMonsters: [{"mob": "minecraft:enderman", "weight": 10, "min": 4, "max": 4}]
+SpawnCreatures: []
+SpawnWaterCreatures: []
+SpawnAmbientCreatures: []
+InheritMobsBiomeName: 

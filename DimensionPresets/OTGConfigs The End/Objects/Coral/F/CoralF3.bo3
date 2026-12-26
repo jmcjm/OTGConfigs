@@ -1,0 +1,68 @@
+Author: totemo
+Description: Coral shape F, magenta concrete standing in for dead bubble coral blocks.
+Version: 3
+SettingsMode: WriteDisable
+Tree: true
+Frequency: 0
+Rarity: 100.0
+RotateRandomly: true
+SpawnHeight: highestBlock
+SpawnHeightOffset: 0
+SpawnHeightVariance: 0
+MinHeight: 0
+MaxHeight: 255
+ExtrudeMode: None
+ExtrudeThroughBlocks: minecraft:air
+MaxBranchDepth: 10
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+
+Block(-2,0,0,minecraft:magenta_concrete)
+Block(-2,1,0,minecraft:magenta_concrete)
+Block(-2,2,-1,minecraft:magenta_concrete)
+Block(-2,2,1,minecraft:magenta_concrete)
+Block(-2,3,0,minecraft:magenta_concrete)
+Block(-2,3,1,minecraft:magenta_concrete)
+Block(-1,0,-1,minecraft:magenta_concrete)
+Block(-1,0,0,minecraft:magenta_concrete)
+Block(-1,0,1,minecraft:magenta_concrete)
+Block(-1,0,2,minecraft:magenta_concrete)
+Block(-1,1,-2,minecraft:magenta_concrete)
+Block(-1,1,2,minecraft:magenta_concrete)
+Block(-1,2,-2,minecraft:magenta_concrete)
+Block(-1,2,2,minecraft:magenta_concrete)
+Block(-1,3,-2,minecraft:magenta_concrete)
+Block(-1,3,2,minecraft:magenta_concrete)
+Block(-1,4,0,minecraft:magenta_concrete)
+Block(0,0,-1,minecraft:magenta_concrete)
+Block(0,0,0,minecraft:magenta_concrete)
+Block(0,0,1,minecraft:magenta_concrete)
+Block(0,0,2,minecraft:magenta_concrete)
+Block(0,2,-2,minecraft:magenta_concrete)
+Block(0,2,2,minecraft:magenta_concrete)
+Block(0,3,-2,minecraft:magenta_concrete)
+Block(0,4,-1,minecraft:magenta_concrete)
+Block(0,4,1,minecraft:magenta_concrete)
+Block(1,0,-2,minecraft:magenta_concrete)
+Block(1,0,0,minecraft:magenta_concrete)
+Block(1,0,1,minecraft:magenta_concrete)
+Block(1,0,2,minecraft:magenta_concrete)
+Block(1,1,-2,minecraft:magenta_concrete)
+Block(1,1,2,minecraft:magenta_concrete)
+Block(1,2,-2,minecraft:magenta_concrete)
+Block(1,2,2,minecraft:magenta_concrete)
+Block(1,3,-2,minecraft:magenta_concrete)
+Block(1,3,2,minecraft:magenta_concrete)
+Block(1,4,-1,minecraft:magenta_concrete)
+Block(1,4,0,minecraft:magenta_concrete)
+Block(1,4,1,minecraft:magenta_concrete)
+Block(2,0,0,minecraft:magenta_concrete)
+Block(2,1,-1,minecraft:magenta_concrete)
+Block(2,1,0,minecraft:magenta_concrete)
+Block(2,2,-1,minecraft:magenta_concrete)
+Block(2,2,1,minecraft:magenta_concrete)
+Block(2,3,-1,minecraft:magenta_concrete)
+Block(2,3,0,minecraft:magenta_concrete)
+Block(2,3,1,minecraft:magenta_concrete)
+BlockCheck(0,-1,0,minecraft:sand,minecraft:red_sand,minecraft:gravel,minecraft:clay)

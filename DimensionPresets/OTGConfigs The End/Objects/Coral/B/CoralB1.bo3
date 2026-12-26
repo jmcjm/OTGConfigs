@@ -1,0 +1,39 @@
+Author: totemo
+Description: Coral shape B, blue concrete standing in for dead tube coral blocks.
+Version: 3
+SettingsMode: WriteDisable
+Tree: true
+Frequency: 0
+Rarity: 100.0
+RotateRandomly: true
+SpawnHeight: highestBlock
+SpawnHeightOffset: 0
+SpawnHeightVariance: 0
+MinHeight: 0
+MaxHeight: 255
+ExtrudeMode: None
+ExtrudeThroughBlocks: minecraft:air
+MaxBranchDepth: 10
+SourceBlocks: minecraft:air
+MaxPercentageOutsideSourceBlock: 100
+OutsideSourceBlock: placeAnyway
+
+Block(-3,4,0,minecraft:blue_concrete)
+Block(-2,2,0,minecraft:blue_concrete)
+Block(-2,3,0,minecraft:blue_concrete)
+Block(-1,1,0,minecraft:blue_concrete)
+Block(0,0,0,minecraft:blue_concrete)
+Block(0,1,1,minecraft:blue_concrete)
+Block(0,2,2,minecraft:blue_concrete)
+Block(0,3,2,minecraft:blue_concrete)
+Block(0,4,2,minecraft:blue_concrete)
+Block(0,5,2,minecraft:blue_concrete)
+Block(0,6,3,minecraft:blue_concrete)
+Block(0,7,3,minecraft:blue_concrete)
+Block(1,1,0,minecraft:blue_concrete)
+Block(2,2,0,minecraft:blue_concrete)
+Block(2,3,0,minecraft:blue_concrete)
+Block(2,4,0,minecraft:blue_concrete)
+Block(3,5,0,minecraft:blue_concrete)
+Block(3,6,0,minecraft:blue_concrete)
+BlockCheck(0,-1,0,minecraft:sand,minecraft:red_sand,minecraft:gravel,minecraft:clay)
