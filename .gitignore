@@ -1,3 +1,2 @@
-*.bc
-*.bc.inherited
-
+__pycache__/
+*.class
