@@ -1,14 +1,13 @@
-# Port to OpenTerrainGenerator 0.8 / Minecraft 26.4.1
+# Port to BetterTerrainEngine / Minecraft 26.4.1
 
 `world_nether` and `world_the_end` were written for OTG 1.12.2 v6 on Spigot. They are now the DimensionPresets
 `OTGConfigs Nether` and `OTGConfigs The End`, and the WorldPreset `OTGConfigs World` puts them behind the Nether and End
 portals of a vanilla overworld. The originals are in the history (branch `master`).
 
-**Needs OTG 0.8.** The End has air for water, as in the original, and OTG 0.6 stops generating at the first structure of such a world.
-With 0.7 it runs, but the border of the quartz hills is wider than in 1.12.
+**Needs BetterTerrainEngine (BTE) alpha-1.0 or newer**, the successor of OpenTerrainGenerator (OTG). The version for OTG is 0.2, commit `a61559e`.
 
-**Install:** copy `DimensionPresets/` and `WorldPresets/` into `config/OpenTerrainGenerator/` and create a world of the type
-"OTGConfigs World" (server: `level-type=otg\:otgconfigs_world`). The loot tables `otgconfigs:chests/...` of the README are
+**Install:** copy `DimensionPresets/` and `WorldPresets/` into `config/BetterTerrainEngine/` and create a world of the type
+"OTGConfigs World" (server: `level-type=bte\:otgconfigs_world`). The loot tables `otgconfigs:chests/...` of the README are
 still up to a data pack of your own; without it those chests are empty, as before.
 
 **Regenerate:** `scripts/Nbt.java` (compile and run with the 26.4.1 server jar and its libraries) upgrades the tile entity and
@@ -26,7 +25,7 @@ villager files of both `WorldObjects` folders, `scripts/convert.py <original> <c
   has itself. The three parent biomes are kept and never placed.
 - **Liquids:** `UseWorldWaterLevel: true` takes the liquid of the world as well as its level, as in 1.12: lava in the Nether, air
   in the End. The biome files show the same values.
-- **Caves:** OTG's own carvers, as in 1.12, no noise caves and no ore veins.
+- **Caves:** BTE's own carvers, as in 1.12, no noise caves and no ore veins.
 - **Blocks, items, tile entities, villager trades:** Minecraft's own flattening table and data fixers, after reading each name
   the way v6 did: `LAVA` and `SNOW` are still lava and the snow block, stairs without data face north. Seven old Nether objects
   and the lava fountains leave out data 0 instead; they are read that way. Doors take each property from the half that
@@ -52,10 +51,10 @@ villager files of both `WorldObjects` folders, `scripts/convert.py <original> <c
 
 ## Different from the original
 
-- **Dragon fight:** 1.12 had the dragon and the exit portal, but not the ten obsidian pillars with crystals. OTG has only both
+- **Dragon fight:** 1.12 had the dragon and the exit portal, but not the ten obsidian pillars with crystals. BTE has only both
   together (`CreateDragonFight`), so the pillars are new.
 - **Fortresses** spawn blazes and wither skeletons in the open, as in vanilla. OTG v6 forgot that list and had only the spawners.
-- **Mineshafts** are rarer: 0.4 % of the chunks instead of 1 %, OTG 26.4 cannot change that.
+- **Mineshafts** are rarer: 0.4 % of the chunks instead of 1 %, BTE cannot change that.
 - **Caves** end at Y 9 (Y 2 in v6), so the lava at Y 1 to 6 is rarely seen.
 - **Volatility** and its weights are blended between neighbouring biomes; 1.12 switched at the border.
 - **No animals:** `SpawnCreatures` is empty. New chunks had none in 1.12, and later ones needed grass and light above 8. Only the

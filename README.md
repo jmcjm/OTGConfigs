@@ -1,6 +1,7 @@
 OTGConfigs
 ==========
-OpenTerrainGenerator (for Minecraft 1.12.2) configurations.
+BetterTerrainEngine (BTE) configurations for Minecraft 26.4.1. They were written for OpenTerrainGenerator (OTG), its predecessor,
+on Minecraft 1.12.2; `CHANGES.md` says how to install them and what changed. Needs BTE alpha-1.0 or newer.
 
 The Nether configuration is derived (with permission) from that created by 
 YakaryBovine, as discussed on reddit [here](https://www.reddit.com/r/Minecraft/comments/20pckp/the_nether_as_youve_nether_seen_it_before/).

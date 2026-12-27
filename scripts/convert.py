@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Converts OTGConfigs' world_nether and world_the_end (OTG 1.12.2 on Bukkit) to OpenTerrainGenerator 0.8 / Minecraft 26.4.1.
+"""Converts OTGConfigs' world_nether and world_the_end (OTG 1.12.2 on Bukkit) to BetterTerrainEngine alpha-1.0 / Minecraft 26.4.1.
 
 Usage: convert.py <source> <converted nbt> <output>
   source         a checkout of the original (branch master): world_nether/ and world_the_end/
@@ -371,7 +371,7 @@ def write_world(world, s, funcs):
     put('Author', AUTHOR)
     put('Description', w['description'])
     put('MajorVersion', 0)
-    put('MinorVersion', 2)
+    put('MinorVersion', 3)
     put('RegistryName', w['registry'])
     put('SelectableInWorldCreation', 'false')
     put('WorldFog', color(w['fog']))
